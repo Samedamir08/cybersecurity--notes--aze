@@ -1,0 +1,1 @@
+# kibert-hl-k-sizlik-notlar-m
