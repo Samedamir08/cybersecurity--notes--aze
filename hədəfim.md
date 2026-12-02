@@ -1,1 +1,2 @@
-<img width="825" height="1024" alt="Screenshot_20261130_202438_TikTok" src="https://github.com/user-attachments/assets/5c1bc967-66cf-464c-accf-d3e6cb85a005" />
+<img width="896" height="1200" alt="Gemini_Generated_Image_8602718602718602" src="https://github.com/user-attachments/assets/7d9a6436-82b7-42d1-98a0-3c154277d100" />
+
