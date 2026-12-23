@@ -19,3 +19,5 @@ DHCP Offer — 192.168.1.10 ünvanını götürə bilərsən.
 DHCP Request — yaxşı, 192.168.1.10 ünvanını istifadə edirəm.
 
 DHCP ACK — təsdiqləndi, 24 saat işlədə bilərsən
+
+DORA (Discover Offer Request ACK)
