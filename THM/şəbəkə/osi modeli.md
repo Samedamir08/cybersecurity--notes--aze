@@ -17,6 +17,6 @@ cihaz switch
 
 xüsusiyyətləri maşurutlaşdırma edir paketə yaxşı yolu seçir
 
-cihazları router 
+cihazları core switch (l3 switch ) daxilində routerin funksiyası var router 
 
    
