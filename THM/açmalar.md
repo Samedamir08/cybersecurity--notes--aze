@@ -8,3 +8,4 @@ ARP  Address Resolution Protocol cihazların bir-birinə məlumat göndərə bil
 
 DHCP Dynamic Host Configuration Protocol bir şəbəkəyə qoşulan cihazlara avtomatik olaraq IP ünvanı verir
 
+VLAN (Virtual Local Area Network) alt şəbəkə. 1 lan kabeldən yeni priivet ip yaradır
