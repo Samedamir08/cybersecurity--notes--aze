@@ -15,7 +15,7 @@ cihaz switch
 
 # layer 3 --- network 
 
-xüsusiyyətləri ip arp icmp bu qatda yerləşir 
+xüsusiyyətləri maşurutlaşdırma edir paketə yaxşı yolu seçir
 
 cihazları router 
 
