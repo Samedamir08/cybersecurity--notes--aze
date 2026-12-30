@@ -30,7 +30,7 @@ ps aux arxa planda olanlar
 
 top arxa planda olanlar canlı
 
-sistemlə əlaqəli olan proseslər bu cür yazılır   systemctl [option] [service] 
+sistemlə əlaqəli olan proseslər bu cür yazılır   systemctl [option] [service] (alternativ olaraq kill -9 pid yazmaq olar)
 
 <img width="510" height="107" alt="Ekran şəkli 2026-12-29 222203" src="https://github.com/user-attachments/assets/c8fc8129-e8bd-46d4-bbe0-8b2fe05e8973" />
 
