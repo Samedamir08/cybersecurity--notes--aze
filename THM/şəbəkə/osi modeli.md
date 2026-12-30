@@ -3,13 +3,13 @@
 
 xüsusiyyətləri ; məlumatın simli və ya simsiz şəkildə router ə ötürülməsi
 
-burada məlumatlar əsasən bitlər formasında ötürülür
+burada məlumatlar əsasən bitlər formasında ötürülür 0110 formasında ötürülür
 
 cihazlar ; rj45 
 
 # layer 2--- Data Link 
 
-xüsusiyyətləri ; mac addresslər bu qatda yerləşir
+xüsusiyyətləri ; mac addresslər bu qatda yerləşir məlumat frame lər olaraq ötürülür
 
 cihaz switch 
 
